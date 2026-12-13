@@ -2,6 +2,11 @@
 
 Two programs meet. Neither can say where it is.
 
+<p align="center">
+  <a href="https://drksci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/by-drksci-dark.svg"><img src="https://drksci.com/badge/by-drksci.svg" alt="by drksci" height="20"></picture></a>
+  &nbsp;<a href="https://drksci.com/where-am-i"><b>Read the write-up on drksci.com</b></a>
+</p>
+
 Ask one and it will name a building. A building is not a place: it tells you
 nothing about what the program can see, what it can reach, who is with it, or
 what happens next. Every agent protocol in circulation describes the building.
@@ -138,3 +143,9 @@ threshold was chosen. Where a measurement disagreed with the expectation that
 was written down beforehand, the disagreement is reported rather than retuned.
 
 Primer fingerprint: `df2f8b9972c40bfdd132366a58b4780f65f23feba1ef20a060c25d4eff2661ba`
+
+## Support
+
+The whole six-family experiment cost $0.05, so one beer funds a great many reruns. The goal is more places and more model families, to see whether the address still says near and the root still says same.
+
+<p><a href="https://ko-fi.com/Z6F22BJVPR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/shout-a-beer-dark.svg"><img src="https://drksci.com/badge/shout-a-beer.svg" alt="Shout a beer on Ko-fi" height="20"></picture></a></p>
